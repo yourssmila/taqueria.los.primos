@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taquería Los Primos</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>Taquería Los Primos</header>
+ <img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+<img src="https://i.imgur.com/OLuNxrD.gif" alt="Tacos animados" width="120">
+
+    <!-- MENU -->
+    <nav>
+        <a onclick="openMenu()">Menú</a>
+        <a onclick="openPromo()">Promos</a>
+        <a onclick="openBest()">Más vendidos</a>
+        <a onclick="openUbicacion()">Ubicación</a>
+        <a onclick="toggleCart()">
+            🛒 Carrito
+            <span id="badge" class="badge">0</span>
+        </a>
+    </nav>
+</section>
+    </div>
+</section>
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Los mejores tacos de Reynosa Tamaulipas están aquí</h1>
+        <h2>🕒 Horario</h2>
+        <p>Martes a Domingo — 6:00 PM a 11:00 PM</p>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="historia">
+
+        <h2>Nuestra Historia</h2>
+
+        <p>
+            Taquería Los Primos es un pequeño negocio familiar que inició en el año 2020,
+            fundado por Don Vicente Pérez y Bernabé Hernández, con el propósito de
+            deleitar a los vecinos y visitantes con sus exquisitos tacos y tortas,
+            preparados con sabor casero, tradición y pasión por la buena comida.
+        </p>
+
+    </section>
+
+    <!-- MENU DE PRODUCTOS -->
+    <section class="menu">
+
+        <div class="item">
+            <h3>Tacos maíz/harina</h3>
+            <p>$90</p>
+            <button onclick="addCart(this,'Tacos maíz/harina',90)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Sincronizadas</h3>
+            <p>$100</p>
+            <button onclick="addCart(this,'Sincronizadas',100)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Tortas sencillas</h3>
+            <p>$40</p>
+            <button onclick="addCart(this,'Tortas sencillas',40)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Torta especial</h3>
+            <p>$55</p>
+            <button onclick="addCart(this,'Torta especial',55)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Tostadas (4 pz)</h3>
+            <p>$90</p>
+            <button onclick="addCart(this,'Tostadas (4 pz)',90)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Papa asada con carne</h3>
+            <p>$80</p>
+            <button onclick="addCart(this,'Papa asada con carne',80)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Orden de papas</h3>
+            <p>$35</p>
+            <button onclick="addCart(this,'Orden de papas',35)">Agregar</button>
+        </div>
+
+        <div class="item">
+            <h3>Hamburguesas</h3>
+            <p>$65</p>
+            <button onclick="addCart(this,'Hamburguesas',65)">Agregar</button>
+        </div>
+
+    </section>
+
+    <!-- CARRITO -->
+    <div id="cart" class="cart">
+
+        <h3>Carrito</h3>
+
+        <div id="cartItems"></div>
+
+        <textarea id="notes" placeholder="Especificaciones del pedido..."></textarea>
+
+        <h4 id="total">Total: $0</h4>
+
+        <button onclick="finalizarPedido()" class="finish-btn">
+            Finalizar pedido
+        </button>
+
+        <h2>⭐ Opiniones</h2>
+
+        <form class="review-form">
+
+            <input type="text" placeholder="Tu nombre" required>
+
+            <textarea placeholder="Escribe tu opinión aquí..." required></textarea>
+
+            <button type="submit">Enviar Opinión</button>
+
+        </form>
+
+    </div>
+
+    <!-- OVERLAY -->
+    <div id="overlay" class="overlay">
+
+        <h1>🎉 Pedido enviado</h1>
+
+        <p>Te contactaremos pronto</p>
+
+        <button onclick="cerrarOverlay()">Cerrar</button>
+
+    </div>
+
+    <div id="modal" class="modal">
+
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <img id="modalImg">
+
+    <iframe 
+        id="mapa"
+        src="<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3583.4896123868243!2d-98.2746429248055!3d26.082931577151538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86650f2c3f160809%3A0xe8b44cca3403b8fc!2sFerrocarril%20228%2C%20Villas%20del%20Prado%2C%20Reynosa%2C%20Tamps.!5e0!3m2!1sen!2smx!4v1779660225077!5m2!1sen!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>"
+        width="90%"
+        height="450"
+        style="border:0; display:none; border-radius:15px;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+
+</div>
+
+            </div>
+<!-- FOOTER -->
+    <footer>
+        <p>© 2026 Taquería Los Primos</p>
+        <p>Reynosa, Tamaulipas</p>
+        <p>Abierto: Martes a Domingo 6:00 PM - 11:00 PM</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
